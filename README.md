@@ -281,18 +281,6 @@ Run:
 java -cp out com.library.console.LibraryConsoleApp
 ```
 
-Run self-tests:
-
-```bash
-javac -d out $(find src -name "*.java")
-java -ea -cp out com.library.test.LibrarySystemSelfTest
-```
-
-## Submission Notes
-- Push code to a public GitHub repository
-- Create a PR for submission
-- Include this README in the repo root
-
 ## Final Submission Checklist
 - Public GitHub repository link added in submission
 - PR link added in submission
