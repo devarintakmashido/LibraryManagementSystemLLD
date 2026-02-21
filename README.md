@@ -287,3 +287,6 @@ java -cp out com.library.console.LibraryConsoleApp
 - Java source code included
 - README included at repository root
 - Class diagram present in README
+
+## PR Note
+Submission PR branch.
